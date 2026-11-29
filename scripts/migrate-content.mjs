@@ -16,7 +16,7 @@ const dbPath = resolve(dbFlag >= 0 ? process.argv[dbFlag + 1] : join(root, '.dat
 const mediaDir = join(root, 'public/media/articles');
 const emails = {
   redaksi: 'redaksi@bacaankunetwork.com',
-  rizal: 'rizal@bacaankunetwork.com',
+  dita: 'dita@bacaankunetwork.com',
   jenny: 'jenny@bacaankunetwork.com',
   rere: 'rere@bacaankunetwork.com',
 };

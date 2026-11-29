@@ -1,5 +1,5 @@
 export const EDITORS = [
-  { slug: 'rizal', name: 'Rizal' },
+  { slug: 'dita', name: 'Dita' },
   { slug: 'jenny', name: 'Jenny' },
   { slug: 'rere', name: 'Rere' },
   { slug: 'redaksi', name: 'Redaksi' },
