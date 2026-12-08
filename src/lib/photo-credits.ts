@@ -557,8 +557,8 @@ export const articlePhotoCredits: ArticlePhotoCredit[] = [
   },
   {
     src: '/media/articles/nepal-van-java-magelang.jpg',
-    width: 1600,
-    height: 900,
+    width: 900,
+    height: 1600,
     title: 'Lanskap Nepal van Java, Kabupaten Magelang',
     author: 'Alharomain354',
     license: 'CC BY-SA 4.0',
