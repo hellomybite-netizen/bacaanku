@@ -1275,4 +1275,14 @@ export const articlePhotoCredits: ArticlePhotoCredit[] = [
     licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
     source: 'https://commons.wikimedia.org/wiki/File:Candi_Jago,_001_General_View_from_West_(40385409172).jpg',
   },
+  {
+    src: '/media/articles/gado-gado-cemara-jakarta-ilustrasi.jpg',
+    width: 1055,
+    height: 633,
+    title: 'Gado-gado khas Jakarta (ilustrasi hidangan)',
+    author: 'Piknikdong',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
+    source: 'https://commons.wikimedia.org/wiki/File:Gado_gado_jakarta.jpg',
+  },
 ];
