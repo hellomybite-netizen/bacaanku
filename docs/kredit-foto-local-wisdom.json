@@ -2239,14 +2239,14 @@
   "local": "/media/articles/museum-mandala-wangsit-siliwangi-bandung.jpg"
  },
  "pantai-baron-gunungkidul-yogyakarta": {
-  "file": "File:Baron Beach Gunung Kidul.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Baron_Beach_Gunung_Kidul.jpg",
-  "author": "Crisco 1492",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "file": "File:BaronBeach 18 Oktober 2019.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BaronBeach_18_Oktober_2019.jpg",
+  "author": "Nurul Khafi",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "orig": "",
-  "desc": "Perahu nelayan di Pantai Baron, Gunungkidul, Yogyakarta",
-  "alt": "Perahu nelayan di Pantai Baron, Gunungkidul, Yogyakarta",
+  "desc": "Foto udara teluk Pantai Baron, Gunungkidul, Yogyakarta",
+  "alt": "Foto udara teluk Pantai Baron, Gunungkidul, Yogyakarta",
   "local": "/media/articles/pantai-baron-gunungkidul-yogyakarta.jpg"
  },
  "jembatan-suramadu-surabaya": {
@@ -2413,5 +2413,27 @@
   "desc": "Gedung utama Museum Satria Mandala, Jakarta",
   "alt": "Gedung utama Museum Satria Mandala, Jakarta",
   "local": "/media/articles/museum-satria-mandala-jakarta.jpg"
+ },
+ "pemandian-air-panas-cangar-batu": {
+  "file": "File:Cangar batu malang - panoramio (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cangar_batu_malang_-_panoramio_(1).jpg",
+  "author": "bromo gunung",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "orig": "",
+  "desc": "Pengunjung berendam di kolam Pemandian Air Panas Cangar, Kota Batu",
+  "alt": "Pengunjung berendam di kolam Pemandian Air Panas Cangar, Kota Batu",
+  "local": "/media/articles/pemandian-air-panas-cangar-batu.jpg"
+ },
+ "air-terjun-kakek-bodo-pasuruan": {
+  "file": "File:Pintu masuk kawasan wisata air terjun Kakek Bodo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pintu_masuk_kawasan_wisata_air_terjun_Kakek_Bodo.jpg",
+  "author": "Dinas Komunikasi dan Informatika Pemerintah Provinsi Jawa Timur",
+  "license": "Domain publik",
+  "license_url": "https://commons.wikimedia.org/wiki/Template:PD-IDGov",
+  "orig": "",
+  "desc": "Pintu masuk kawasan wisata Air Terjun Kakek Bodo, Pasuruan",
+  "alt": "Pintu masuk kawasan wisata Air Terjun Kakek Bodo, Pasuruan",
+  "local": "/media/articles/air-terjun-kakek-bodo-pasuruan.jpg"
  }
 }
